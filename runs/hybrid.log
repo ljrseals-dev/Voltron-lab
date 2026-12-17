@@ -1,0 +1,18 @@
+{"linear_stored_params": 267640, "linear_dense_equiv_params": 1769472, "linear_storage_ratio": 0.15125415943287038, "model_stored_params": 344824, "trainable_params": 309436}
+corpus: 12,009,488 bytes
+step   100 |    53s | train 2.994 | val 3.078 | bpb 4.441
+step   200 |   110s | train 2.819 | val 2.889 | bpb 4.168
+step   300 |   170s | train 2.664 | val 2.733 | bpb 3.943
+step   400 |   227s | train 2.497 | val 2.651 | bpb 3.824
+step   500 |   285s | train 2.387 | val 2.566 | bpb 3.703
+step   600 |   346s | train 2.304 | val 2.582 | bpb 3.725
+step   700 |   401s | train 2.387 | val 2.551 | bpb 3.680
+step   800 |   450s | train 2.406 | val 2.521 | bpb 3.637
+step   900 |   495s | train 2.402 | val 2.456 | bpb 3.544
+step  1000 |   544s | train 2.386 | val 2.437 | bpb 3.516
+step  1100 |   590s | train 2.231 | val 2.363 | bpb 3.409
+step  1200 |   635s | train 2.139 | val 2.356 | bpb 3.398
+step  1300 |   682s | train 2.222 | val 2.373 | bpb 3.423
+step  1400 |   729s | train 2.137 | val 2.327 | bpb 3.357
+step  1500 |   777s | train 2.113 | val 2.324 | bpb 3.353
+DONE val_loss=2.3324 bpb=3.3650 steps=1503
